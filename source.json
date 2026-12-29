@@ -1,0 +1,31 @@
+{
+  "name": "Brazil · Weather chicken weighted",
+  "hosts": [
+    "apisidra.ibge.gov.br",
+    "power.larc.nasa.gov",
+    "raw.githubusercontent.com"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_weather_chicken_weighted",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_CHICKEN_BROILER_MUNI_WEIGHTS.csv",
+          "BR_WEATHER_CHICKEN_MUNI_MONTHLY.csv",
+          "BR_WEATHER_CHICKEN_WEIGHTED_DAILY.csv",
+          "BR_WEATHER_CHICKEN_WEIGHTED_MONTHLY.csv",
+          "BR_WEATHER_CHICKEN_WEIGHTED_STATE_ANOMALY.csv",
+          "BR_WEATHER_CHICKEN_WEIGHTED_STATE_CLIMATOLOGY.csv",
+          "BR_WEATHER_CHICKEN_WEIGHTED_STATE_DAILY.csv",
+          "BR_WEATHER_CHICKEN_WEIGHTED_STATE_MONTHLY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
